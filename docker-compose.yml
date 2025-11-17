@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  hms-frontend:
+    image: akhilreddy9/hospital-frontend:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    restart: unless-stopped
